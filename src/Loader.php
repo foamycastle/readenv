@@ -23,8 +23,8 @@ class Loader
      */
     public function __construct(string $path)
     {
-        //if path not found, exit
-        if(!file_exists($path)) {
+
+        if (!is_file($path) || !is_readable($path)) {
             throw new PathException($path);
         }
 
