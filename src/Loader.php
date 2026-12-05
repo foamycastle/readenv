@@ -31,11 +31,7 @@ class Loader implements EnvLoaderInterface
 
         //read lines into file (blank lines are kept: they can be part of a multi-line quoted value)
         $this->lines = preg_split('/\r\n|\r|\n/', file_get_contents($path));
-
-        //if no lines exist, exit
-        if(count($this->lines) === 0) {
-            return;
-        }
+        
 
         $this->parseValues();
     }
