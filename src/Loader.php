@@ -20,6 +20,7 @@ class Loader implements EnvLoaderInterface
     /**
      * Read the env file and build the object
      * @param string $path
+     * @throws PathException
      */
     public function __construct(string $path)
     {
