@@ -9,7 +9,7 @@
 
 namespace Foamycastle\Readenv;
 
-class Loader
+class Loader implements EnvLoaderInterface
 {
     /**
      * quoted value: opening quote, then escaped chars or anything but the quote/backslash (newlines included), then closing quote
