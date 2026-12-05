@@ -11,7 +11,10 @@ namespace Foamycastle\Readenv;
 
 class Loader
 {
-    private const QUOTED = '/^(["\'])((?:\\\\.|(?!\1|\\\\).)*+)\1/s';
+    /**
+     * quoted value: opening quote, then escaped chars or anything but the quote/backslash (newlines included), then closing quote
+     */
+    private const string QUOTED = '/^(["\'])((?:\\\\.|(?!\1|\\\\).)*+)\1/s';
     private array $lines = [];
 
     /**
