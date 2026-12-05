@@ -1,4 +1,26 @@
 {
+    "name": "foamycastle/readenv",
+    "description": "A small, dependency-free library for reading .env files into a case-insensitive lookup object",
+    "type": "library",
+    "keywords": [
+        "env",
+        "dotenv",
+        ".env",
+        "environment",
+        "configuration"
+    ],
+    "homepage": "https://github.com/foamycastle/readenv",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Aaron Sollman",
+            "email": "unclepong@gmail.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/foamycastle/readenv/issues",
+        "source": "https://github.com/foamycastle/readenv"
+    },
     "require": {
         "php": "^8.4"
     },
@@ -17,5 +39,8 @@
     },
     "scripts": {
         "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
     }
 }

@@ -7,14 +7,12 @@ It parses a `.env` file into a read-only lookup object. Keys are case-insensitiv
 ## Requirements
 
 - PHP 8.4 or later
-- Composer (for autoloading)
+- Composer
 
 ## Installation
 
-The package is autoloaded via PSR-4 under the `Foamycastle\Readenv` namespace from `src/`. From the repository root:
-
 ```sh
-composer install
+composer require foamycastle/readenv
 ```
 
 Then include Composer's autoloader:
@@ -104,3 +102,14 @@ The rules in full:
 | `EnvLoader` (`EnvLoaderInterface`) | `__construct(string $path)` reads and parses the file. `getLines(): EnvObjectInterface` returns the parsed values. |
 | `EnvObject` (`EnvObjectInterface`) | `get(string $key): string` looks up a value. |
 | `PathException` | Thrown by `EnvLoader` when the path does not exist, is not a file, or is not readable. |
+
+## Running the tests
+
+```sh
+composer install
+composer test
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
