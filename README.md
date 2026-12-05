@@ -26,11 +26,11 @@ require 'vendor/autoload.php';
 ## Usage
 
 ```php
-use Foamycastle\Readenv\Loader;
+use Foamycastle\Readenv\EnvLoader;
 use Foamycastle\Readenv\PathException;
 
 try {
-    $loader = new Loader(__DIR__ . '/.env');
+    $loader = new EnvLoader(__DIR__ . '/.env');
 } catch (PathException $e) {
     // the path does not exist, is not a file, or is not readable
     exit($e->getMessage());
