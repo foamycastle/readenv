@@ -46,8 +46,6 @@ class Loader implements EnvLoaderInterface
      */
     private function parseValues():void
     {
-        //quoted value: opening quote, then escaped chars or anything but the quote/backslash (newlines included), then closing quote
-        $quoted = '/^(["\'])((?:\\\\.|(?!\1|\\\\).)*+)\1/s';
 
         $lines = [];
         $count = count($this->lines);
