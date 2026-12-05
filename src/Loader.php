@@ -11,6 +11,7 @@ namespace Foamycastle\Readenv;
 
 class Loader
 {
+    private const QUOTED = '/^(["\'])((?:\\\\.|(?!\1|\\\\).)*+)\1/s';
     private array $lines = [];
 
     /**
