@@ -22,8 +22,7 @@ class Loader
     {
         //if path not found, exit
         if(!file_exists($path)) {
-            $this->lines['Error']="Cannot parse '$path'. Path not found";
-            return;
+            throw new PathException($path);
         }
 
         //read lines into file
