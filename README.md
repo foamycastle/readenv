@@ -101,14 +101,6 @@ The rules in full:
 
 | Class / interface | Purpose |
 |---|---|
-| `Loader` (`EnvLoaderInterface`) | `__construct(string $path)` reads and parses the file. `getLines(): EnvObjectInterface` returns the parsed values. |
+| `EnvLoader` (`EnvLoaderInterface`) | `__construct(string $path)` reads and parses the file. `getLines(): EnvObjectInterface` returns the parsed values. |
 | `EnvObject` (`EnvObjectInterface`) | `get(string $key): string` looks up a value. |
-| `PathException` | Thrown by `Loader` when the path does not exist, is not a file, or is not readable. |
-
-## Development
-
-There is no test suite yet. `loader_test.php` is a quick manual check that loads `./.env` and prints a few lookups:
-
-```sh
-php loader_test.php
-```
+| `PathException` | Thrown by `EnvLoader` when the path does not exist, is not a file, or is not readable. |
